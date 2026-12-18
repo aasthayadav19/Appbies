@@ -25,7 +25,7 @@ const Support = () => {
           <div className="contact_info">
             <div>
               <img src={callImg} alt="call icon" />
-              <p>+444 1234 567890</p>
+              <p>+91 98260 12345</p>
             </div>
 
             <div>
@@ -36,15 +36,15 @@ const Support = () => {
 
             <div>
               <img src={addresImg} alt="addressImg" />
-              <p>2935 Alamada st</p>
-              <p>Main Road, London</p>
+              <p>84, 100 Feet Road</p>
+              <p>Indiranagar, Bengaluru, KA</p>
             </div>
           </div>
 
           <div className="chat">
             <h4>Online Chat</h4>
-            <img src={chatImg} alt="czat" />
-            <p>John Thomas</p>
+            <img className= 'chat_img' src={chatImg} alt="czat" />
+            <p>Aastha Yadav</p>
             <a href="#">ONLINE</a>
             <button>START CHAT</button>
           </div>
